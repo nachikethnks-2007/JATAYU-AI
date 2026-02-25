@@ -1,0 +1,29 @@
+{
+  "session_id": "6d1219c6-bd25-4ed2-8298-9d7472f4f7d2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hey bro who am i can u give me a very short discription about me"
+    },
+    {
+      "role": "assistant",
+      "content": "You're Nachiketh, a 2nd-year ECE student with a passion for coding and creating projects."
+    },
+    {
+      "role": "user",
+      "content": "hey bro who am i can u give me a very short discription about me"
+    },
+    {
+      "role": "assistant",
+      "content": "You're Nachiketh, a driven ECE student with interests in coding and self-improvement."
+    },
+    {
+      "role": "user",
+      "content": "hey bro who am i can u give me a discription about me"
+    },
+    {
+      "role": "assistant",
+      "content": "You're Nachiketh, a highly driven engineering student from India, pursuing Electronics and Communication Engineering. You have a strong inclination toward self-improvement, discipline building, technical mastery, and physical transformation."
+    }
+  ]
+}

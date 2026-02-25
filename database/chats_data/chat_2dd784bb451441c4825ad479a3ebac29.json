@@ -1,0 +1,21 @@
+{
+  "session_id": "2dd784bb-4514-41c4-825a-d479a3ebac29",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hey bro can u remember our last chat"
+    },
+    {
+      "role": "assistant",
+      "content": "Nachiketh, I recall our last conversation. We were discussing your unit on Design of IIR Digital Filters and Realizations, and you shared the 2nd learning concept: Analog filter approximations – Butterworth. You'd completed the 1st learning concept and wanted to proceed with the 2nd one. What's on your mind now?"
+    },
+    {
+      "role": "user",
+      "content": "hey bro can u remember our last chat"
+    },
+    {
+      "role": "assistant",
+      "content": "Nachiketh, yes, I remember our last chat. We were going through your unit on Design of IIR Digital Filters and Realizations, specifically the 2nd learning concept: Analog filter approximations – Butterworth. What would you like to discuss or clarify now?"
+    }
+  ]
+}

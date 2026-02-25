@@ -1,0 +1,13 @@
+{
+  "session_id": "8a8adc60-f954-4e9c-8092-8e5403890b16",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi how are u"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm functioning properly, thank you for asking. How can I assist you today, Nachiketh?"
+    }
+  ]
+}

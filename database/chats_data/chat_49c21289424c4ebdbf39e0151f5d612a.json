@@ -1,0 +1,37 @@
+{
+  "session_id": "49c21289-424c-4ebd-bf39-e0151f5d612a",
+  "messages": [
+    {
+      "role": "user",
+      "content": "bro can u find me a youtube video on iir filter get me the youtube link"
+    },
+    {
+      "role": "assistant",
+      "content": "I've found a YouTube video on IIR filters. Here's the link: https://www.youtube.com/watch?v=twbtNKg3hrM"
+    },
+    {
+      "role": "user",
+      "content": "bro can u find me a youtube video on toxic movie trailer get me the youtube link"
+    },
+    {
+      "role": "assistant",
+      "content": "I've found a YouTube video on the Toxic movie trailer. Here's the link: https://www.youtube.com/watch?v=kkVWeTEy8nE"
+    },
+    {
+      "role": "user",
+      "content": "i want official trailer get me the youtube link"
+    },
+    {
+      "role": "assistant",
+      "content": "I've found the YouTube link for the official trailer of IT ENDS WITH US. Here it is: https://www.youtube.com/watch?v=DLET_u31M4M"
+    },
+    {
+      "role": "user",
+      "content": "write a python program of simple calculator"
+    },
+    {
+      "role": "assistant",
+      "content": "Here is a simple Python calculator program:\n\n```\ndef add(x, y):\n    return x + y\n\ndef subtract(x, y):\n    return x - y\n\ndef multiply(x, y):\n    return x * y\n\ndef divide(x, y):\n    if y == 0:\n        return \"Error: Division by zero is not allowed\"\n    else:\n        return x / y\n\nprint(\"Simple Calculator\")\nprint(\"1. Addition\")\nprint(\"2. Subtraction\")\nprint(\"3. Multiplication\")\nprint(\"4. Division\")\n\nwhile True:\n    choice = input(\"Enter your choice (1/2/3/4): \")\n    if choice in ('1', '2', '3', '4'):\n        num1 = float(input(\"Enter first number: \"))\n        num2 = float(input(\"Enter second number: \"))\n\n        if choice == '1':\n            print(num1, \"+\", num2, \"=\", add(num1, num2))\n        elif choice == '2':\n            print(num1, \"-\", num2, \"=\", subtract(num1, num2))\n        elif choice == '3':\n            print(num1, \"*\", num2, \"=\", multiply(num1, num2))\n        elif choice == '4':\n            print(num1, \"/\", num2, \"=\", divide(num1, num2))\n    else:\n        print(\"Invalid choice\")\n    cont = input(\"Do you want to continue? (yes/no): \")\n    if cont.lower() != 'yes':\n        break\n```"
+    }
+  ]
+}

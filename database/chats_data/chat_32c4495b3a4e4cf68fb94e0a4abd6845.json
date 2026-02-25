@@ -1,0 +1,21 @@
+{
+  "session_id": "32c4495b-3a4e-4cf6-8fb9-4e0a4abd6845",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi bro]"
+    },
+    {
+      "role": "assistant",
+      "content": "Nachiketh, how can I assist you today?"
+    },
+    {
+      "role": "user",
+      "content": "can u explain me about chebyshev filter from digital siganal processing"
+    },
+    {
+      "role": "assistant",
+      "content": "Nachiketh, a Chebyshev filter is a type of analog filter that can be used to approximate digital filters. It's known for its steeper roll-off in the stopband compared to Butterworth filters, but it may have ripple in the passband. The Chebyshev filter is designed to have a maximum ripple in the passband and a monotonic roll-off in the stopband. Would you like me to elaborate on its characteristics or design process?"
+    }
+  ]
+}

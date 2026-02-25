@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 20 15% 7%;
+    --foreground: 38 60% 90%;
+
+    --card: 20 18% 10%;
+    --card-foreground: 38 60% 90%;
+
+    --popover: 20 18% 10%;
+    --popover-foreground: 38 60% 90%;
+
+    --primary: 38 80% 50%;
+    --primary-foreground: 20 20% 8%;
+
+    --secondary: 20 15% 14%;
+    --secondary-foreground: 38 40% 70%;
+
+    --muted: 20 12% 13%;
+    --muted-foreground: 30 15% 45%;
+
+    --accent: 25 20% 16%;
+    --accent-foreground: 38 55% 80%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 25 15% 15%;
+    --input: 25 15% 15%;
+    --ring: 38 80% 50%;
+
+    --radius: 0.5rem;
+
+    --user-bubble: 38 75% 45%;
+    --user-bubble-foreground: 20 20% 8%;
+    --ai-bubble: 20 15% 14%;
+    --ai-bubble-foreground: 38 50% 85%;
+
+    --gold: 38 80% 50%;
+    --gold-dim: 38 50% 30%;
+    --saffron: 25 90% 55%;
+    --crimson: 0 65% 35%;
+    --temple-dark: 20 18% 6%;
+
+    --sidebar-background: 20 18% 6%;
+    --sidebar-foreground: 38 30% 65%;
+    --sidebar-primary: 38 80% 50%;
+    --sidebar-primary-foreground: 20 20% 8%;
+    --sidebar-accent: 25 18% 12%;
+    --sidebar-accent-foreground: 38 55% 80%;
+    --sidebar-border: 25 12% 13%;
+    --sidebar-ring: 38 80% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Crimson Text', Georgia, serif;
+  }
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: 'Cinzel', serif;
+  }
+}
+
+/* Golden glow effects */
+.glow-gold {
+  box-shadow: 0 0 20px hsl(38 80% 50% / 0.15), 0 0 60px hsl(38 80% 50% / 0.05);
+}
+
+.glow-gold-strong {
+  box-shadow: 0 0 30px hsl(38 80% 50% / 0.25), 0 0 80px hsl(38 80% 50% / 0.1);
+}
+
+.border-glow {
+  border-color: hsl(38 80% 50% / 0.3);
+}
+
+/* Ornamental divider */
+.ornament-divider {
+  background: linear-gradient(90deg, transparent, hsl(38 80% 50% / 0.4), transparent);
+  height: 1px;
+}
+
+/* Typing animation */
+@keyframes pulse-dot {
+  0%, 80%, 100% { opacity: 0.3; transform: scale(0.8); }
+  40% { opacity: 1; transform: scale(1); }
+}
+
+.typing-dot {
+  animation: pulse-dot 1.4s infinite ease-in-out;
+  background: hsl(38 80% 50%);
+}
+.typing-dot:nth-child(2) { animation-delay: 0.2s; }
+.typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+/* Subtle golden shimmer on hero */
+@keyframes shimmer {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+.shimmer {
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(20 18% 8%);
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(38 50% 30%);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(38 60% 40%);
+}

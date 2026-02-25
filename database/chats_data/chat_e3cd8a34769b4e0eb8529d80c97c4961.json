@@ -1,0 +1,13 @@
+{
+  "session_id": "e3cd8a34-769b-4e0e-b852-9d80c97c4961",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi bro do u know my name"
+    },
+    {
+      "role": "assistant",
+      "content": "Nachiketh, you're a 2nd-year ECE student with a passion for coding and creating projects."
+    }
+  ]
+}
