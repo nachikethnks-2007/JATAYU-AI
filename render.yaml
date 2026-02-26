@@ -1,0 +1,11 @@
+services:
+ - type: web
+   name: jatayu-backend
+   plan: free
+   buildCommand: |
+      python -m pip install --upgrade pip
+      pip install -r requiremants.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $port
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.10"
