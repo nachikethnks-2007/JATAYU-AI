@@ -19,12 +19,12 @@ def _is_rate_limit_error(exc: Exception) -> bool:
     msg = str(exc).lower()
     return "429" in str(exc) or "rate limit" in msg or "tokens per day" in msg
 
-from app.services.vector_service import VectorStoreService
+# from app.services.vector_service import VectorStoreService  # Disabled for lightweight hackathon deployment
 from app.services.groq_service import GroqService
 from app.services.realtime_service import RealtimeGroqService
 from app.services.chat_service import ChatService
 from config import VECTOR_STORE_DIR
-from langchain_community.vectorstores import FAISS
+# from langchain_community.vectorstores import FAISS  # Disabled for lightweight hackathon deployment
 
 # ------------------------------------------------------------
 # LOGGING
@@ -41,7 +41,7 @@ logger = logging.getLogger("J.A.T.A.Y.U")
 # GLOBAL SERVICE REFERENCES
 # ------------------------------------------------------------
 
-vector_store_service: VectorStoreService = None
+vector_store_service = None
 groq_service: GroqService = None
 realtime_service: RealtimeGroqService = None
 chat_service: ChatService = None
@@ -71,17 +71,18 @@ async def lifespan(app: FastAPI):
     logger.info("=" * 60)
 
     try:
-        logger.info("Initializing vector store service...")
-        vector_store_service = VectorStoreService()
-        vector_store_service.create_vector_store()
-        logger.info("Vector store initialized successfully")
+        # logger.info("Initializing vector store service...")
+        # vector_store_service = VectorStoreService()
+        # vector_store_service.create_vector_store()
+        # logger.info("Vector store initialized successfully")
+        logger.info("Vector store disabled for lightweight deployment")
 
         logger.info("Initializing Groq service (general queries)...")
-        groq_service = GroqService(vector_store_service)
+        groq_service = GroqService(None)
         logger.info("Groq service initialized successfully")
 
         logger.info("Initializing Realtime Groq service (with Tavily search)...")
-        realtime_service = RealtimeGroqService(vector_store_service)
+        realtime_service = RealtimeGroqService(None)
         logger.info("Realtime Groq service initialized successfully")
 
         logger.info("Initializing chat service...")
@@ -90,7 +91,7 @@ async def lifespan(app: FastAPI):
 
         logger.info("=" * 60)
         logger.info("Service Status:")
-        logger.info("  - Vector Store: Ready")
+        logger.info("  - Vector Store: Disabled (lightweight mode)")
         logger.info("  - Groq AI (General): Ready")
         logger.info("  - Groq AI (Realtime): Ready")
         logger.info("  - Chat Service: Ready")

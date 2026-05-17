@@ -1,0 +1,21 @@
+{
+  "session_id": "a11e4598-9578-4132-b663-2caa475e5d05",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi i am Nachiketh"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello Nachiketh, how can I assist you this evening?"
+    },
+    {
+      "role": "user",
+      "content": "introduce your self"
+    },
+    {
+      "role": "assistant",
+      "content": "I am JATAYU, a sophisticated AI assistant, at your service. I'm here to provide you with efficient and accurate information, while maintaining a dash of British wit, of course."
+    }
+  ]
+}
